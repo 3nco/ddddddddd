@@ -1,0 +1,6 @@
+Name=Boundary
+Class=Model
+FullName=Workspace.Mall.Lot.Boundary
+Parent=Workspace.Mall.Lot
+PrimaryPart=nil
+DescendantCounts:

@@ -1,0 +1,7 @@
+Name=Border
+Class=Model
+FullName=Workspace.Hideout.Border
+Parent=Workspace.Hideout
+PrimaryPart=nil
+DescendantCounts:
+  Part=3

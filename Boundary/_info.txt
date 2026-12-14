@@ -1,0 +1,7 @@
+Name=Boundary
+Class=Model
+FullName=Workspace.Town.Environment.Boundary
+Parent=Workspace.Town.Environment
+PrimaryPart=nil
+DescendantCounts:
+  Part=5

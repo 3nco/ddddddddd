@@ -1,0 +1,19 @@
+Name=Booth
+Class=Model
+FullName=Workspace.Town.ChopShop.Booth
+Parent=Workspace.Town.ChopShop
+PrimaryPart=Body
+Pos=(-231.0, 3.7, 1536.5)
+DescendantCounts:
+  Frame=59
+  UICorner=57
+  TextLabel=37
+  Part=10
+  SurfaceGui=6
+  UIAspectRatioConstraint=4
+  UIStroke=3
+  Attachment=1
+  UIGridLayout=1
+  SurfaceLight=1
+  UIGradient=1
+  ProximityPrompt=1

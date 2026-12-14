@@ -1,0 +1,4 @@
+Model : Border
+  Part : Wall size=(2.0,80.0,800.0)
+  Part : Wall size=(800.0,80.0,2.0)
+  Part : Wall size=(2.0,80.0,800.0)

@@ -1,0 +1,5 @@
+Model : BOOT
+  MeshPart : MeshPart size=(6.2,0.1,0.1)
+    WeldConstraint : WeldConstraint
+  MeshPart : MeshPart size=(0.1,0.1,0.1)
+    WeldConstraint : WeldConstraint

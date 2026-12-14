@@ -1,0 +1,6 @@
+Name=Bracket
+Class=Model
+FullName=Workspace.Town.SecurityCameras.SecurityCamera.Bracket
+Parent=Workspace.Town.SecurityCameras.SecurityCamera
+PrimaryPart=nil
+DescendantCounts:

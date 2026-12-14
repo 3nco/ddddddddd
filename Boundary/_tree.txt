@@ -1,0 +1,6 @@
+Model : Boundary
+  Part : InvisibleWall size=(4.0,220.0,718.0)
+  Part : InvisibleWall size=(1216.0,220.0,4.0)
+  Part : InvisibleWall size=(4.0,220.0,718.0)
+  Part : InvisibleCeiling size=(1216.0,2.0,726.0)
+  Part : InvisibleWall size=(1216.0,220.0,4.0)

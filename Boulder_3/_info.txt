@@ -1,0 +1,8 @@
+Name=Boulder
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.Rocks.Boulder
+Parent=Workspace.Hideout.Compound.Scenery.Rocks
+PrimaryPart=nil
+Tags=Assistant:601fb005-9d64-4bdf-889a-67b612dc9045
+DescendantCounts:
+  UnionOperation=1

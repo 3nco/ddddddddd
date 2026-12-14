@@ -1,0 +1,8 @@
+Name=BOOT
+Class=Model
+FullName=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body.BOOT
+Parent=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body
+PrimaryPart=nil
+DescendantCounts:
+  WeldConstraint=2
+  MeshPart=2

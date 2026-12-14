@@ -1,0 +1,6 @@
+Name=Booth
+Class=Model
+FullName=Workspace.Desert.ChopShop.Booth
+Parent=Workspace.Desert.ChopShop
+PrimaryPart=nil
+DescendantCounts:

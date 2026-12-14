@@ -1,0 +1,6 @@
+Model : Brakes
+  Model : G1
+    Part : Part size=(0.1,0.4,0.4)
+      SpotLight : Light
+    Part : Part size=(0.1,0.4,0.4)
+      SpotLight : Light

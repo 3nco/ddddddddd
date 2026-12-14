@@ -1,0 +1,6 @@
+Name=Booth
+Class=Model
+FullName=Workspace.NewMap.ChopShop.Booth
+Parent=Workspace.NewMap.ChopShop
+PrimaryPart=nil
+DescendantCounts:

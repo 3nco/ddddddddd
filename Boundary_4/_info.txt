@@ -1,0 +1,6 @@
+Name=Boundary
+Class=Model
+FullName=Workspace.Lab.Site.Boundary
+Parent=Workspace.Lab.Site
+PrimaryPart=nil
+DescendantCounts:

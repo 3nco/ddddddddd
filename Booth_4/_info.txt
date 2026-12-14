@@ -1,0 +1,9 @@
+Name=Booth
+Class=Model
+FullName=Workspace.Lab.Facility.Booth
+Parent=Workspace.Lab.Facility
+PrimaryPart=nil
+Attr.Building=Booth
+DescendantCounts:
+  Model=2
+  Folder=1

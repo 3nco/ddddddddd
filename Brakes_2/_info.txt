@@ -1,0 +1,9 @@
+Name=Brakes
+Class=Model
+FullName=Workspace.Town.Truck.Tractor.Body.Brakes
+Parent=Workspace.Town.Truck.Tractor.Body
+PrimaryPart=nil
+DescendantCounts:
+  Part=2
+  SpotLight=2
+  Model=1

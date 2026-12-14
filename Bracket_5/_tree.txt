@@ -1,0 +1,3 @@
+Model : Bracket
+  Part : Motor size=(0.4,0.2,1.7)
+  UnionOperation : Arm size=(0.9,0.9,1.3)

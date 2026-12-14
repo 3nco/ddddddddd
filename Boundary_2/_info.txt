@@ -1,0 +1,6 @@
+Name=Boundary
+Class=Model
+FullName=Workspace.Desert.Environment.Boundary
+Parent=Workspace.Desert.Environment
+PrimaryPart=nil
+DescendantCounts:

@@ -1,0 +1,9 @@
+Name=Brakes
+Class=Model
+FullName=Workspace.Hideout.Truck.Tractor.Body.Brakes
+Parent=Workspace.Hideout.Truck.Tractor.Body
+PrimaryPart=nil
+DescendantCounts:
+  Part=2
+  SpotLight=2
+  Model=1
