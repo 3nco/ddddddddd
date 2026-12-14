@@ -1,0 +1,6 @@
+Name=Bars
+Class=Model
+FullName=Workspace.Desert.SheriffOffice.EvidenceWindowBars.Bars
+Parent=Workspace.Desert.SheriffOffice.EvidenceWindowBars
+PrimaryPart=nil
+DescendantCounts:

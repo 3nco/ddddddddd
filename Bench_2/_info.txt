@@ -1,0 +1,7 @@
+Name=Bench
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.Lobby.Bench
+Parent=Workspace.Town.PoliceStation.Fitout.Lobby
+PrimaryPart=nil
+DescendantCounts:
+  Part=4

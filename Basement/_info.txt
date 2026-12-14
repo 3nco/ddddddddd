@@ -1,0 +1,7 @@
+Name=Basement
+Class=Model
+FullName=Workspace.Hideout.Basement
+Parent=Workspace.Hideout
+PrimaryPart=nil
+DescendantCounts:
+  Model=11

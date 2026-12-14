@@ -1,0 +1,6 @@
+Name=Barricade
+Class=Model
+FullName=Workspace.Bank.Environment.Street.Barricade
+Parent=Workspace.Bank.Environment.Street
+PrimaryPart=nil
+DescendantCounts:

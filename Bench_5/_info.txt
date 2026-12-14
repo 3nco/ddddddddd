@@ -1,0 +1,7 @@
+Name=Bench
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.CellBlock.Bench
+Parent=Workspace.Town.PoliceStation.Fitout.CellBlock
+PrimaryPart=nil
+DescendantCounts:
+  Part=6

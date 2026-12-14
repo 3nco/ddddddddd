@@ -1,0 +1,12 @@
+Model : Basement
+  Model : Inside
+    Model : Floor1
+    Model : Floor2
+    Model : Stairs
+    Model : Floor2Cover
+  Model : Shell
+  Model : Stairwell
+  Model : Entrance
+    Model : Hatch
+      Model : Left
+      Model : Right

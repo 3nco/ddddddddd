@@ -1,0 +1,7 @@
+Name=Bars
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.ChiefWindowBars.Bars
+Parent=Workspace.Town.PoliceStation.Fitout.ChiefWindowBars
+PrimaryPart=nil
+DescendantCounts:
+  Part=16

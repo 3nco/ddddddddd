@@ -1,0 +1,6 @@
+Name=Bench
+Class=Model
+FullName=Workspace.NewMap.Environment.Subway.Furniture.Bench
+Parent=Workspace.NewMap.Environment.Subway.Furniture
+PrimaryPart=nil
+DescendantCounts:

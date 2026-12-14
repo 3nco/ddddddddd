@@ -1,0 +1,6 @@
+Name=Basement
+Class=Model
+FullName=Workspace.Bank.Tower.Basement
+Parent=Workspace.Bank.Tower
+PrimaryPart=nil
+DescendantCounts:

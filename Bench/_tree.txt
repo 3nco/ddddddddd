@@ -1,0 +1,5 @@
+Model : Bench
+  Part : Seat size=(8.0,0.3,1.6)
+  Part : Leg size=(0.2,1.5,0.2)
+  Part : Leg size=(0.2,1.5,0.2)
+  Part : Leg size=(0.2,1.5,0.2)
