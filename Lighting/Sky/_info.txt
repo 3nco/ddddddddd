@@ -1,0 +1,2 @@
+Class=Sky
+FullName=Lighting.Sky

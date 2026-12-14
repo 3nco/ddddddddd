@@ -1,0 +1,3 @@
+Class: BindableEvent
+Path: PlayerScripts/PunchClient/Punch
+FullName: Players.0t8i.PlayerScripts.PunchClient.Punch

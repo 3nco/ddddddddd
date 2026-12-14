@@ -1,0 +1,7 @@
+Lighting : Lighting
+  Sky : Sky
+  SunRaysEffect : SunRays
+  DepthOfFieldEffect : DepthOfField
+  Atmosphere : Atmosphere
+  BloomEffect : Bloom
+  ColorCorrectionEffect : ColorCorrection

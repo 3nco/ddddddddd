@@ -1,0 +1,2 @@
+Class=SunRaysEffect
+FullName=Lighting.SunRays

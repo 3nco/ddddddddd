@@ -1,0 +1,3 @@
+Class: RemoteEvent
+Path: ReplicatedStorage/Remotes/Hotbar
+FullName: ReplicatedStorage.Remotes.Hotbar

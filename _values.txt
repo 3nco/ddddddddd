@@ -1,0 +1,345 @@
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/BodyTypeScale	0.30000001192092896
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/BodyProportionScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/BodyWidthScale	0.7799999713897705
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/BodyHeightScale	0.7400000095367432
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/BodyDepthScale	0.7799999713897705
+NumberValue	ReplicatedStorage/JournalPhoto/Daughter/Humanoid/HeadScale	0.8600000143051147
+StringValue	ReplicatedStorage/JournalPhoto/Daughter/Accessory (Straight Anime Girl Hairstyle(Brown)Accessory)/Handle/AvatarPartScaleType	Classic
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Accessory (Straight Anime Girl Hairstyle(Brown)Accessory)/Handle/HairAttachment/OriginalPosition	-0.000030517578125, 1.1934373378753662, -0.1126098558306694
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Accessory (Straight Anime Girl Hairstyle(Brown)Accessory)/Handle/OriginalSize	2.4102163314819336, 3.423574447631836, 1.7409560680389404
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/HumanoidRootPart/RootRigAttachment/OriginalPosition	0, -0.3499999940395355, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/HumanoidRootPart/OriginalSize	2, 2, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/HumanoidRootPart/RootAttachment/OriginalPosition	0, 0, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftHand/LeftWristRigAttachment/OriginalPosition	0.00047898292541503906, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftHand/LeftGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightHand/RightWristRigAttachment/OriginalPosition	3.5762786865234375e-07, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightHand/RightGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerArm/LeftElbowRigAttachment/OriginalPosition	0.0004786252975463867, 0.25868821144104004, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerArm/LeftWristRigAttachment/OriginalPosition	0.0004786252975463867, -0.5009286999702454, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerArm/RightElbowRigAttachment/OriginalPosition	1.1920928955078125e-07, 0.2585794925689697, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerArm/RightWristRigAttachment/OriginalPosition	1.1920928955078125e-07, -0.5009286999702454, -6.862447526056303e-18
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperArm/LeftShoulderRigAttachment/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperArm/LeftShoulderRigAttachment/JointRotation/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperArm/LeftElbowRigAttachment/OriginalPosition	0.0004792213439941406, -0.33405637741088867, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperArm/LeftShoulderAttachment/OriginalPosition	2.384185791015625e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperArm/RightShoulderRigAttachment/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperArm/RightShoulderRigAttachment/JointRotation/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperArm/RightElbowRigAttachment/OriginalPosition	-5.960464477539062e-07, -0.334165096282959, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperArm/RightShoulderAttachment/OriginalPosition	-8.344650268554688e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftFoot/LeftAnkleRigAttachment/OriginalPosition	-1.7881393432617188e-07, 0.10193967819213867, -0.0000017222776023118058
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftFoot/LeftFootAttachment/OriginalPosition	0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerLeg/LeftKneeRigAttachment/OriginalPosition	2.9802322387695312e-08, 0.3790184259414673, -1.6086059417830256e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerLeg/LeftAnkleRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.5471571683883667, -0.0000022140159217087785
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/WaistRigAttachment/OriginalPosition	-5.960464477539063e-08, -0.7999857068061829, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/NeckRigAttachment/OriginalPosition	-5.960464477539063e-08, 0.8000171184539795, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/LeftShoulderRigAttachment/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/LeftShoulderRigAttachment/JointRotation/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/RightShoulderRigAttachment/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/RightShoulderRigAttachment/JointRotation/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/BodyFrontAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, -0.49999988079071045
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/BodyBackAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, 0.5
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/LeftCollarAttachment/OriginalPosition	-0.9999998807907104, 0.8000169992446899, -7.273973778865184e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/NeckAttachment/OriginalPosition	-5.058594965134944e-08, 0.8000171184539795, 7.111724187325308e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/RightCollarAttachment/OriginalPosition	0.9999999403953552, 0.8000167608261108, 4.612959969563235e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/UpperTorso/OriginalSize	2, 1.6000003814697266, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperLeg/LeftHipRigAttachment/OriginalPosition	5.960464477539063e-08, 0.4207821488380432, -1.6391277313232422e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperLeg/LeftKneeRigAttachment/OriginalPosition	8.940696716308594e-08, -0.40110236406326294, -4.290814956675604e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LeftUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightFoot/RightAnkleRigAttachment/OriginalPosition	-0, 0.10193955898284912, 0.00007644779543625191
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightFoot/RightFootAttachment/OriginalPosition	-0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerLeg/RightKneeRigAttachment/OriginalPosition	-0, 0.37917429208755493, 0.000025553606974426657
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerLeg/RightAnkleRigAttachment/OriginalPosition	-0, -0.5471571683883667, 0.00007626898150192574
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/RootRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/WaistRigAttachment/OriginalPosition	-1.1920928955078125e-07, 0.20002491772174835, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/LeftHipRigAttachment/OriginalPosition	-0.5000001192092896, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/RightHipRigAttachment/OriginalPosition	0.49999988079071045, -0.1999722570180893, -0.00001912085645017214
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/WaistBackAttachment/OriginalPosition	-1.4641321399722074e-07, -0.1999722570180893, 0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/WaistCenterAttachment/OriginalPosition	-4.220008804622921e-07, -0.1999722570180893, -1.6543612251060553e-24
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/WaistFrontAttachment/OriginalPosition	-1.3221986705502786e-07, -0.1999722570180893, -0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/LowerTorso/OriginalSize	2, 0.4001007080078125, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperLeg/RightHipRigAttachment/OriginalPosition	-0, 0.42078226804733276, -0.0000667300628265366
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperLeg/RightKneeRigAttachment/OriginalPosition	-0, -0.4009464979171753, -0.000021876789105590433
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/RightUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/FaceCenterAttachment/OriginalPosition	-0.0021143853664398193, -0.02883148193359375, -0.106165811419487
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/FaceFrontAttachment/OriginalPosition	-0.0021143853664398193, -0.06002211570739746, -0.49064746499061584
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/HairAttachment/OriginalPosition	-0.0021143853664398193, 0.5743076801300049, 0.01981315203011036
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/HatAttachment/OriginalPosition	-0.0021143853664398193, 0.5743076801300049, 0.01981315203011036
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/NeckRigAttachment/OriginalPosition	-0.0021143853664398193, -0.5521224737167358, 0.04322109371423721
+StringValue	ReplicatedStorage/JournalPhoto/Daughter/Head/AvatarPartScaleType	Classic
+Vector3Value	ReplicatedStorage/JournalPhoto/Daughter/Head/OriginalSize	1.2000000476837158, 1.1999999284744263, 1.200000286102295
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/BodyTypeScale	0.30000001192092896
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/BodyProportionScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/BodyWidthScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/BodyHeightScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/BodyDepthScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Rusty/Humanoid/HeadScale	1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/BrownNeatBoyHair/Handle/OriginalSize	1.2000000476837158, 1.2000000476837158, 1.2000000476837158
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/HumanoidRootPart/RootRigAttachment/OriginalPosition	0, -0.3499999940395355, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/HumanoidRootPart/OriginalSize	2, 2, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/HumanoidRootPart/RootAttachment/OriginalPosition	0, 0, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftHand/LeftWristRigAttachment/OriginalPosition	0.00047898292541503906, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftHand/LeftGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightHand/RightWristRigAttachment/OriginalPosition	3.5762786865234375e-07, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightHand/RightGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerArm/LeftElbowRigAttachment/OriginalPosition	0.0004786252975463867, 0.25868821144104004, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerArm/LeftWristRigAttachment/OriginalPosition	0.0004786252975463867, -0.5009286999702454, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerArm/RightElbowRigAttachment/OriginalPosition	1.1920928955078125e-07, 0.2585794925689697, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerArm/RightWristRigAttachment/OriginalPosition	1.1920928955078125e-07, -0.5009286999702454, -6.862447526056303e-18
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperArm/LeftShoulderRigAttachment/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperArm/LeftShoulderRigAttachment/JointRotation/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperArm/LeftElbowRigAttachment/OriginalPosition	0.0004792213439941406, -0.33405637741088867, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperArm/LeftShoulderAttachment/OriginalPosition	2.384185791015625e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperArm/RightShoulderRigAttachment/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperArm/RightShoulderRigAttachment/JointRotation/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperArm/RightElbowRigAttachment/OriginalPosition	-5.960464477539062e-07, -0.334165096282959, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperArm/RightShoulderAttachment/OriginalPosition	-8.344650268554688e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftFoot/LeftAnkleRigAttachment/OriginalPosition	-1.7881393432617188e-07, 0.10193967819213867, -0.0000017222776023118058
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftFoot/LeftFootAttachment/OriginalPosition	0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerLeg/LeftKneeRigAttachment/OriginalPosition	2.9802322387695312e-08, 0.3790184259414673, -1.6086059417830256e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerLeg/LeftAnkleRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.5471571683883667, -0.0000022140159217087785
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/WaistRigAttachment/OriginalPosition	-5.960464477539063e-08, -0.7999857068061829, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/NeckRigAttachment/OriginalPosition	-5.960464477539063e-08, 0.8000171184539795, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/LeftShoulderRigAttachment/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/LeftShoulderRigAttachment/JointRotation/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/RightShoulderRigAttachment/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/RightShoulderRigAttachment/JointRotation/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/BodyFrontAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, -0.49999988079071045
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/BodyBackAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, 0.5
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/LeftCollarAttachment/OriginalPosition	-0.9999998807907104, 0.8000169992446899, -7.273973778865184e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/NeckAttachment/OriginalPosition	-5.058594965134944e-08, 0.8000171184539795, 7.111724187325308e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/RightCollarAttachment/OriginalPosition	0.9999999403953552, 0.8000167608261108, 4.612959969563235e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/UpperTorso/OriginalSize	2, 1.6000003814697266, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperLeg/LeftHipRigAttachment/OriginalPosition	5.960464477539063e-08, 0.4207821488380432, -1.6391277313232422e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperLeg/LeftKneeRigAttachment/OriginalPosition	8.940696716308594e-08, -0.40110236406326294, -4.290814956675604e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LeftUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightFoot/RightAnkleRigAttachment/OriginalPosition	-0, 0.10193955898284912, 0.00007644779543625191
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightFoot/RightFootAttachment/OriginalPosition	-0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerLeg/RightKneeRigAttachment/OriginalPosition	-0, 0.37917429208755493, 0.000025553606974426657
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerLeg/RightAnkleRigAttachment/OriginalPosition	-0, -0.5471571683883667, 0.00007626898150192574
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/RootRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/WaistRigAttachment/OriginalPosition	-1.1920928955078125e-07, 0.20002491772174835, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/LeftHipRigAttachment/OriginalPosition	-0.5000001192092896, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/RightHipRigAttachment/OriginalPosition	0.49999988079071045, -0.1999722570180893, -0.00001912085645017214
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/WaistBackAttachment/OriginalPosition	-1.4641321399722074e-07, -0.1999722570180893, 0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/WaistCenterAttachment/OriginalPosition	-4.220008804622921e-07, -0.1999722570180893, -1.6543612251060553e-24
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/WaistFrontAttachment/OriginalPosition	-1.3221986705502786e-07, -0.1999722570180893, -0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/LowerTorso/OriginalSize	2, 0.4001007080078125, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperLeg/RightHipRigAttachment/OriginalPosition	-0, 0.42078226804733276, -0.0000667300628265366
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperLeg/RightKneeRigAttachment/OriginalPosition	-0, -0.4009464979171753, -0.000021876789105590433
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/RightUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/FaceCenterAttachment/OriginalPosition	0, -0.09399999678134918, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/FaceFrontAttachment/OriginalPosition	0, 0, -0.6000000238418579
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/HairAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/HatAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/NeckRigAttachment/OriginalPosition	0, -0.5860000252723694, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Rusty/Head/OriginalSize	1.196195125579834, 1.2029438018798828, 1.1979091167449951
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/BodyTypeScale	0.30000001192092896
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/BodyProportionScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/BodyWidthScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/BodyHeightScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/BodyDepthScale	1
+NumberValue	ReplicatedStorage/JournalPhoto/Wife/Humanoid/HeadScale	1
+ObjectValue	ReplicatedStorage/JournalPhoto/Wife/Straight It Girl Hair in/ThumbnailConfiguration/ThumbnailCameraTarget	Handle
+CFrameValue	ReplicatedStorage/JournalPhoto/Wife/Straight It Girl Hair in/ThumbnailConfiguration/ThumbnailCameraValue	3.86528015, 1.89653301, -14.8331375, -0.968427777, -0.0292244926, 0.247575492, -1.32042915e-05, 0.993110955, 0.117177896, -0.2492944, 0.113475062, -0.961756587
+StringValue	ReplicatedStorage/JournalPhoto/Wife/Straight It Girl Hair in/Handle/AvatarPartScaleType	Classic
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Straight It Girl Hair in/Handle/OriginalSize	1, 1, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/HumanoidRootPart/RootRigAttachment/OriginalPosition	0, -0.3499999940395355, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/HumanoidRootPart/OriginalSize	2, 2, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/HumanoidRootPart/RootAttachment/OriginalPosition	0, 0, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftHand/LeftWristRigAttachment/OriginalPosition	0.00047898292541503906, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftHand/LeftGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightHand/RightWristRigAttachment/OriginalPosition	3.5762786865234375e-07, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightHand/RightGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerArm/LeftElbowRigAttachment/OriginalPosition	0.0004786252975463867, 0.25868821144104004, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerArm/LeftWristRigAttachment/OriginalPosition	0.0004786252975463867, -0.5009286999702454, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerArm/RightElbowRigAttachment/OriginalPosition	1.1920928955078125e-07, 0.2585794925689697, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerArm/RightWristRigAttachment/OriginalPosition	1.1920928955078125e-07, -0.5009286999702454, -6.862447526056303e-18
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperArm/LeftShoulderRigAttachment/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperArm/LeftShoulderRigAttachment/JointRotation/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperArm/LeftElbowRigAttachment/OriginalPosition	0.0004792213439941406, -0.33405637741088867, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperArm/LeftShoulderAttachment/OriginalPosition	2.384185791015625e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperArm/RightShoulderRigAttachment/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperArm/RightShoulderRigAttachment/JointRotation/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperArm/RightElbowRigAttachment/OriginalPosition	-5.960464477539062e-07, -0.334165096282959, 8.940696716308594e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperArm/RightShoulderAttachment/OriginalPosition	-8.344650268554688e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftFoot/LeftAnkleRigAttachment/OriginalPosition	-1.7881393432617188e-07, 0.10193967819213867, -0.0000017222776023118058
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftFoot/LeftFootAttachment/OriginalPosition	0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerLeg/LeftKneeRigAttachment/OriginalPosition	2.9802322387695312e-08, 0.3790184259414673, -1.6086059417830256e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerLeg/LeftAnkleRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.5471571683883667, -0.0000022140159217087785
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/WaistRigAttachment/OriginalPosition	-5.960464477539063e-08, -0.7999857068061829, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/NeckRigAttachment/OriginalPosition	-5.960464477539063e-08, 0.8000171184539795, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/LeftShoulderRigAttachment/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/LeftShoulderRigAttachment/JointRotation/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/RightShoulderRigAttachment/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/RightShoulderRigAttachment/JointRotation/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/BodyFrontAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, -0.49999988079071045
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/BodyBackAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, 0.5
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/LeftCollarAttachment/OriginalPosition	-0.9999998807907104, 0.8000169992446899, -7.273973778865184e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/NeckAttachment/OriginalPosition	-5.058594965134944e-08, 0.8000171184539795, 7.111724187325308e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/RightCollarAttachment/OriginalPosition	0.9999999403953552, 0.8000167608261108, 4.612959969563235e-08
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/UpperTorso/OriginalSize	2, 1.6000003814697266, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperLeg/LeftHipRigAttachment/OriginalPosition	5.960464477539063e-08, 0.4207821488380432, -1.6391277313232422e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperLeg/LeftKneeRigAttachment/OriginalPosition	8.940696716308594e-08, -0.40110236406326294, -4.290814956675604e-07
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LeftUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightFoot/RightAnkleRigAttachment/OriginalPosition	-0, 0.10193955898284912, 0.00007644779543625191
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightFoot/RightFootAttachment/OriginalPosition	-0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerLeg/RightKneeRigAttachment/OriginalPosition	-0, 0.37917429208755493, 0.000025553606974426657
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerLeg/RightAnkleRigAttachment/OriginalPosition	-0, -0.5471571683883667, 0.00007626898150192574
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/RootRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/WaistRigAttachment/OriginalPosition	-1.1920928955078125e-07, 0.20002491772174835, 7.644625506630354e-20
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/LeftHipRigAttachment/OriginalPosition	-0.5000001192092896, -0.1999722570180893, -0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/RightHipRigAttachment/OriginalPosition	0.49999988079071045, -0.1999722570180893, -0.00001912085645017214
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/WaistBackAttachment/OriginalPosition	-1.4641321399722074e-07, -0.1999722570180893, 0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/WaistCenterAttachment/OriginalPosition	-4.220008804622921e-07, -0.1999722570180893, -1.6543612251060553e-24
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/WaistFrontAttachment/OriginalPosition	-1.3221986705502786e-07, -0.1999722570180893, -0.5000000596046448
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/LowerTorso/OriginalSize	2, 0.4001007080078125, 1
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperLeg/RightHipRigAttachment/OriginalPosition	-0, 0.42078226804733276, -0.0000667300628265366
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperLeg/RightKneeRigAttachment/OriginalPosition	-0, -0.4009464979171753, -0.000021876789105590433
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/RightUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/FaceCenterAttachment/OriginalPosition	0, -0.09399999678134918, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/FaceFrontAttachment/OriginalPosition	0, 0, -0.6000000238418579
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/HairAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/HatAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/NeckRigAttachment/OriginalPosition	0, -0.5860000252723694, 0
+Vector3Value	ReplicatedStorage/JournalPhoto/Wife/Head/OriginalSize	1.196195125579834, 1.2029438018798828, 1.1979091167449951
+IntValue	LocalPlayer/leaderstats/Level	8
+NumberValue	Character/Humanoid/BodyTypeScale	0.18000000715255737
+NumberValue	Character/Humanoid/BodyProportionScale	0
+NumberValue	Character/Humanoid/BodyWidthScale	1.0177321434020996
+NumberValue	Character/Humanoid/BodyHeightScale	1.0498710870742798
+NumberValue	Character/Humanoid/BodyDepthScale	1.0498710870742798
+NumberValue	Character/Humanoid/HeadScale	1.0605839490890503
+StringValue	Character/Animate/cheer	
+StringValue	Character/Animate/climb	
+StringValue	Character/Animate/dance	
+NumberValue	Character/Animate/dance/Animation1/Weight	10
+NumberValue	Character/Animate/dance/Animation2/Weight	10
+NumberValue	Character/Animate/dance/Animation3/Weight	10
+StringValue	Character/Animate/dance2	
+NumberValue	Character/Animate/dance2/Animation1/Weight	10
+NumberValue	Character/Animate/dance2/Animation2/Weight	10
+NumberValue	Character/Animate/dance2/Animation3/Weight	10
+StringValue	Character/Animate/dance3	
+NumberValue	Character/Animate/dance3/Animation1/Weight	10
+NumberValue	Character/Animate/dance3/Animation2/Weight	10
+NumberValue	Character/Animate/dance3/Animation3/Weight	10
+StringValue	Character/Animate/run	
+StringValue	Character/Animate/jump	
+StringValue	Character/Animate/fall	
+StringValue	Character/Animate/laugh	
+StringValue	Character/Animate/point	
+StringValue	Character/Animate/sit	
+StringValue	Character/Animate/toollunge	
+StringValue	Character/Animate/toolnone	
+StringValue	Character/Animate/toolslash	
+StringValue	Character/Animate/wave	
+NumberValue	Character/Animate/ScaleDampeningPercent	1
+StringValue	Character/Animate/walk	
+StringValue	Character/Animate/swim	
+StringValue	Character/Animate/swimidle	
+StringValue	Character/Animate/pose	
+NumberValue	Character/Animate/pose/ZombiePose/Weight	0
+StringValue	Character/Animate/idle	
+NumberValue	Character/Animate/idle/Animation1/Weight	9
+NumberValue	Character/Animate/idle/Animation2/Weight	1
+StringValue	Character/Animate/mood	
+Vector3Value	Character/Head/HairAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	Character/Head/OriginalSize	1.197849988937378, 1.2000004053115845, 1.197849988937378
+Vector3Value	Character/Head/FaceCenterAttachment/OriginalPosition	0, 0, 0
+Vector3Value	Character/Head/NeckRigAttachment/OriginalPosition	0, -0.5, 0
+StringValue	Character/Head/AvatarPartScaleType	Classic
+Vector3Value	Character/Head/FaceFrontAttachment/OriginalPosition	3.9356886638586275e-09, 0, -0.6002722978591919
+Vector3Value	Character/Head/HatAttachment/OriginalPosition	0, 0.6000000238418579, 0
+Vector3Value	Character/LeftUpperArm/LeftElbowRigAttachment/OriginalPosition	0.0004792213439941406, -0.33405637741088867, 8.940696716308594e-08
+Vector3Value	Character/LeftUpperArm/LeftShoulderAttachment/OriginalPosition	2.384185791015625e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	Character/LeftUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	Character/LeftUpperArm/LeftShoulderRigAttachment/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	Character/LeftUpperArm/LeftShoulderRigAttachment/JointRotation/OriginalPosition	0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	Character/LeftLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	Character/LeftLowerLeg/LeftAnkleRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.5471571683883667, -0.0000022140159217087785
+Vector3Value	Character/LeftLowerLeg/LeftKneeRigAttachment/OriginalPosition	2.9802322387695312e-08, 0.3790184259414673, -1.6086059417830256e-07
+Vector3Value	Character/LeftHand/LeftWristRigAttachment/OriginalPosition	0.00047898292541503906, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	Character/LeftHand/LeftGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	Character/LeftHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	Character/UpperTorso/OriginalSize	2, 1.6000003814697266, 1
+Vector3Value	Character/UpperTorso/LeftShoulderRigAttachment/JointRotation/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	Character/UpperTorso/LeftShoulderRigAttachment/OriginalPosition	-1, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	Character/UpperTorso/NeckAttachment/OriginalPosition	-5.058594965134944e-08, 0.8000171184539795, 7.111724187325308e-08
+Vector3Value	Character/UpperTorso/BodyBackAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, 0.5
+Vector3Value	Character/UpperTorso/RightShoulderRigAttachment/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	Character/UpperTorso/RightShoulderRigAttachment/JointRotation/OriginalPosition	0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+Vector3Value	Character/UpperTorso/LeftCollarAttachment/OriginalPosition	-0.9999998807907104, 0.8000169992446899, -7.273973778865184e-08
+Vector3Value	Character/UpperTorso/RightCollarAttachment/OriginalPosition	0.9999999403953552, 0.8000167608261108, 4.612959969563235e-08
+Vector3Value	Character/UpperTorso/BodyFrontAttachment/OriginalPosition	-5.960464477539063e-08, -0.19998568296432495, -0.49999988079071045
+Vector3Value	Character/UpperTorso/WaistRigAttachment/OriginalPosition	-5.960464477539063e-08, -0.7999857068061829, 1.1920928955078125e-07
+Vector3Value	Character/UpperTorso/NeckRigAttachment/OriginalPosition	-5.960464477539063e-08, 0.8000171184539795, 1.1920928955078125e-07
+Vector3Value	Character/RightUpperArm/RightShoulderRigAttachment/JointRotation/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	Character/RightUpperArm/RightShoulderRigAttachment/OriginalPosition	-0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+Vector3Value	Character/RightUpperArm/RightElbowRigAttachment/OriginalPosition	-5.960464477539062e-07, -0.334165096282959, 8.940696716308594e-08
+Vector3Value	Character/RightUpperArm/OriginalSize	1, 1.1686992645263672, 1
+Vector3Value	Character/RightUpperArm/RightShoulderAttachment/OriginalPosition	-8.344650268554688e-07, 0.5843266248703003, -2.7096831445305725e-08
+Vector3Value	Character/HumanoidRootPart/RootRigAttachment/OriginalPosition	0, -0.3499999940395355, 0
+Vector3Value	Character/HumanoidRootPart/OriginalSize	2, 2, 1
+Vector3Value	Character/HumanoidRootPart/RootAttachment/OriginalPosition	0, 0, 0
+Vector3Value	Character/RightUpperLeg/RightKneeRigAttachment/OriginalPosition	-0, -0.4009464979171753, -0.000021876789105590433
+Vector3Value	Character/RightUpperLeg/RightHipRigAttachment/OriginalPosition	-0, 0.42078226804733276, -0.0000667300628265366
+Vector3Value	Character/RightUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	Character/RightLowerLeg/OriginalSize	1, 1.1930999755859375, 1
+Vector3Value	Character/RightLowerLeg/RightKneeRigAttachment/OriginalPosition	-0, 0.37917429208755493, 0.000025553606974426657
+Vector3Value	Character/RightLowerLeg/RightAnkleRigAttachment/OriginalPosition	-0, -0.5471571683883667, 0.00007626898150192574
+Vector3Value	Character/LeftUpperLeg/LeftKneeRigAttachment/OriginalPosition	8.940696716308594e-08, -0.40110236406326294, -4.290814956675604e-07
+Vector3Value	Character/LeftUpperLeg/OriginalSize	1, 1.2166004180908203, 0.9998989105224609
+Vector3Value	Character/LeftUpperLeg/LeftHipRigAttachment/OriginalPosition	5.960464477539063e-08, 0.4207821488380432, -1.6391277313232422e-07
+Vector3Value	Character/RightLowerArm/RightElbowRigAttachment/OriginalPosition	1.1920928955078125e-07, 0.2585794925689697, 7.644625506630354e-20
+Vector3Value	Character/RightLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	Character/RightLowerArm/RightWristRigAttachment/OriginalPosition	1.1920928955078125e-07, -0.5009286999702454, -6.862447526056303e-18
+Vector3Value	Character/LowerTorso/WaistRigAttachment/OriginalPosition	-1.1920928955078125e-07, 0.20002491772174835, 7.644625506630354e-20
+Vector3Value	Character/LowerTorso/LeftHipRigAttachment/OriginalPosition	-0.5000001192092896, -0.1999722570180893, -0
+Vector3Value	Character/LowerTorso/RightHipRigAttachment/OriginalPosition	0.49999988079071045, -0.1999722570180893, -0.00001912085645017214
+Vector3Value	Character/LowerTorso/WaistCenterAttachment/OriginalPosition	-4.220008804622921e-07, -0.1999722570180893, -1.6543612251060553e-24
+Vector3Value	Character/LowerTorso/WaistFrontAttachment/OriginalPosition	-1.3221986705502786e-07, -0.1999722570180893, -0.5000000596046448
+Vector3Value	Character/LowerTorso/OriginalSize	2, 0.4001007080078125, 1
+Vector3Value	Character/LowerTorso/RootRigAttachment/OriginalPosition	-1.1920928955078125e-07, -0.1999722570180893, -0
+Vector3Value	Character/LowerTorso/WaistBackAttachment/OriginalPosition	-1.4641321399722074e-07, -0.1999722570180893, 0.5000000596046448
+Vector3Value	Character/LeftLowerArm/OriginalSize	1, 1.0518989562988281, 1
+Vector3Value	Character/LeftLowerArm/LeftElbowRigAttachment/OriginalPosition	0.0004786252975463867, 0.25868821144104004, 7.644625506630354e-20
+Vector3Value	Character/LeftLowerArm/LeftWristRigAttachment/OriginalPosition	0.0004786252975463867, -0.5009286999702454, 7.644625506630354e-20
+Vector3Value	Character/RightHand/RightGripAttachment/OriginalPosition	0, -0.14995451271533966, -1.4630612099608697e-07
+Vector3Value	Character/RightHand/OriginalSize	1, 0.30010032653808594, 1
+Vector3Value	Character/RightHand/RightWristRigAttachment/OriginalPosition	3.5762786865234375e-07, 0.12504540383815765, 5.960464477539063e-08
+Vector3Value	Character/RightFoot/RightFootAttachment/OriginalPosition	-0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+Vector3Value	Character/RightFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	Character/RightFoot/RightAnkleRigAttachment/OriginalPosition	-0, 0.10193955898284912, 0.00007644779543625191
+Vector3Value	Character/LeftFoot/OriginalSize	1, 0.2999992370605469, 1
+Vector3Value	Character/LeftFoot/LeftAnkleRigAttachment/OriginalPosition	-1.7881393432617188e-07, 0.10193967819213867, -0.0000017222776023118058
+Vector3Value	Character/LeftFoot/LeftFootAttachment/OriginalPosition	0.01827743649482727, -0.15346026420593262, -0.05026386305689812

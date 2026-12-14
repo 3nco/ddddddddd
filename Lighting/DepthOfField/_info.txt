@@ -1,0 +1,2 @@
+Class=DepthOfFieldEffect
+FullName=Lighting.DepthOfField

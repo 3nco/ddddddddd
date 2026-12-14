@@ -1,0 +1,2 @@
+Class=ColorCorrectionEffect
+FullName=Lighting.ColorCorrection

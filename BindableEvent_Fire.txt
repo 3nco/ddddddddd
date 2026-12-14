@@ -1,0 +1,3 @@
+Class: BindableEvent
+Path: PlayerScripts/TouchControls/Fire
+FullName: Players.0t8i.PlayerScripts.TouchControls.Fire

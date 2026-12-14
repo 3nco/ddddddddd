@@ -1,0 +1,3 @@
+Class: RemoteEvent
+Path: ReplicatedStorage/Remotes/LootRelease
+FullName: ReplicatedStorage.Remotes.LootRelease

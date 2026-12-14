@@ -1,0 +1,3 @@
+Class: BindableEvent
+Path: PlayerScripts/JournalClient/Read
+FullName: Players.0t8i.PlayerScripts.JournalClient.Read
