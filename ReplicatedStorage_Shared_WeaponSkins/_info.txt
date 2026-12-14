@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: WeaponSkins
+FullName: ReplicatedStorage.Shared.WeaponSkins
+Parent: ReplicatedStorage.Shared

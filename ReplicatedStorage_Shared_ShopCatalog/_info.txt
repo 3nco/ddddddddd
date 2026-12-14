@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: ShopCatalog
+FullName: ReplicatedStorage.Shared.ShopCatalog
+Parent: ReplicatedStorage.Shared

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: CorkBoard
+FullName: ReplicatedStorage.Shared.CorkBoard
+Parent: ReplicatedStorage.Shared

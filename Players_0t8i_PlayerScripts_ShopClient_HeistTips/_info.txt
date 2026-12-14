@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: HeistTips
+FullName: Players.0t8i.PlayerScripts.ShopClient.HeistTips
+Parent: Players.0t8i.PlayerScripts.ShopClient

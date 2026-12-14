@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: SecurityCams
+FullName: ReplicatedStorage.Shared.SecurityCams
+Parent: ReplicatedStorage.Shared

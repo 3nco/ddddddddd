@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: FurnitureCatalog
+FullName: ReplicatedStorage.Shared.FurnitureCatalog
+Parent: ReplicatedStorage.Shared

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: ShopReviews
+FullName: ReplicatedStorage.Shared.ShopReviews
+Parent: ReplicatedStorage.Shared

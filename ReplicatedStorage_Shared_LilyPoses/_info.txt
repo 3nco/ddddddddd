@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: LilyPoses
+FullName: ReplicatedStorage.Shared.LilyPoses
+Parent: ReplicatedStorage.Shared

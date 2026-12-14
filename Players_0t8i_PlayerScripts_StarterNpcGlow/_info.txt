@@ -1,0 +1,4 @@
+Class: LocalScript
+Name: StarterNpcGlow
+FullName: Players.0t8i.PlayerScripts.StarterNpcGlow
+Parent: Players.0t8i.PlayerScripts

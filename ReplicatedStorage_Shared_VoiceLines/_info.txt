@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: VoiceLines
+FullName: ReplicatedStorage.Shared.VoiceLines
+Parent: ReplicatedStorage.Shared

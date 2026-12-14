@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Upgrades
+FullName: ReplicatedStorage.Shared.Upgrades
+Parent: ReplicatedStorage.Shared

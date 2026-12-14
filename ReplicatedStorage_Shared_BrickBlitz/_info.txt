@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: BrickBlitz
+FullName: ReplicatedStorage.Shared.BrickBlitz
+Parent: ReplicatedStorage.Shared

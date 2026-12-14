@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Toasts
+FullName: ReplicatedStorage.Shared.Toasts
+Parent: ReplicatedStorage.Shared

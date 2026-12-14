@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: JobMaps
+FullName: ReplicatedStorage.Shared.JobMaps
+Parent: ReplicatedStorage.Shared

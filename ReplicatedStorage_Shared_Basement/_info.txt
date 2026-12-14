@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Basement
+FullName: ReplicatedStorage.Shared.Basement
+Parent: ReplicatedStorage.Shared

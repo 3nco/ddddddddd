@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: ItemIndex
+FullName: Players.0t8i.PlayerScripts.ShopClient.ItemIndex
+Parent: Players.0t8i.PlayerScripts.ShopClient

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Titles
+FullName: ReplicatedStorage.Shared.Titles
+Parent: ReplicatedStorage.Shared

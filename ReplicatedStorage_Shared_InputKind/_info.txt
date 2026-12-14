@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: InputKind
+FullName: ReplicatedStorage.Shared.InputKind
+Parent: ReplicatedStorage.Shared

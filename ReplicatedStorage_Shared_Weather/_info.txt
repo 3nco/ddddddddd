@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Weather
+FullName: ReplicatedStorage.Shared.Weather
+Parent: ReplicatedStorage.Shared

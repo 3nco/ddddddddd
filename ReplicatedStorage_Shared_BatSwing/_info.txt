@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: BatSwing
+FullName: ReplicatedStorage.Shared.BatSwing
+Parent: ReplicatedStorage.Shared

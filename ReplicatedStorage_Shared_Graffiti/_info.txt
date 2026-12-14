@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Graffiti
+FullName: ReplicatedStorage.Shared.Graffiti
+Parent: ReplicatedStorage.Shared

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: LoadingTips
+FullName: ReplicatedStorage.Shared.LoadingTips
+Parent: ReplicatedStorage.Shared

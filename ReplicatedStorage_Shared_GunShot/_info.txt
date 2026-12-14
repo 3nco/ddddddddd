@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: GunShot
+FullName: ReplicatedStorage.Shared.GunShot
+Parent: ReplicatedStorage.Shared

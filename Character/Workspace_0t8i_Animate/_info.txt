@@ -1,0 +1,4 @@
+Class: LocalScript
+Name: Animate
+FullName: Workspace.0t8i.Animate
+Parent: Workspace.0t8i

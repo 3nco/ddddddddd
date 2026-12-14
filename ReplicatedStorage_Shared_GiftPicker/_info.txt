@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: GiftPicker
+FullName: ReplicatedStorage.Shared.GiftPicker
+Parent: ReplicatedStorage.Shared

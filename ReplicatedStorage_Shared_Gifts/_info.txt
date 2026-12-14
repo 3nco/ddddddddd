@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Gifts
+FullName: ReplicatedStorage.Shared.Gifts
+Parent: ReplicatedStorage.Shared

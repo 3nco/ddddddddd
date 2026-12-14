@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: AtomicBinding
+FullName: Players.0t8i.PlayerScripts.RbxCharacterSounds.AtomicBinding
+Parent: Players.0t8i.PlayerScripts.RbxCharacterSounds

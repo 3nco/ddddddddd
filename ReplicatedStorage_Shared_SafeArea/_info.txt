@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: SafeArea
+FullName: ReplicatedStorage.Shared.SafeArea
+Parent: ReplicatedStorage.Shared

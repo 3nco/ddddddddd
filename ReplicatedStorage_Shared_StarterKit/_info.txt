@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: StarterKit
+FullName: ReplicatedStorage.Shared.StarterKit
+Parent: ReplicatedStorage.Shared

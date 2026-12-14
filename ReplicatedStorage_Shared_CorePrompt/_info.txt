@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: CorePrompt
+FullName: ReplicatedStorage.Shared.CorePrompt
+Parent: ReplicatedStorage.Shared

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: MeleeAim
+FullName: ReplicatedStorage.Shared.MeleeAim
+Parent: ReplicatedStorage.Shared

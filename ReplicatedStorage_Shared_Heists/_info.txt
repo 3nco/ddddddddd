@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Heists
+FullName: ReplicatedStorage.Shared.Heists
+Parent: ReplicatedStorage.Shared

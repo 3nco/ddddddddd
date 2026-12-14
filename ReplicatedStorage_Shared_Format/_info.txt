@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Format
+FullName: ReplicatedStorage.Shared.Format
+Parent: ReplicatedStorage.Shared

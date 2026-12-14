@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: FurnitureShop
+FullName: Players.0t8i.PlayerScripts.ShopClient.FurnitureShop
+Parent: Players.0t8i.PlayerScripts.ShopClient

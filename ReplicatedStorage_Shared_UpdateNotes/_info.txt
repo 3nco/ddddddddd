@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: UpdateNotes
+FullName: ReplicatedStorage.Shared.UpdateNotes
+Parent: ReplicatedStorage.Shared

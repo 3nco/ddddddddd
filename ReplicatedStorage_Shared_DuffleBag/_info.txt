@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: DuffleBag
+FullName: ReplicatedStorage.Shared.DuffleBag
+Parent: ReplicatedStorage.Shared

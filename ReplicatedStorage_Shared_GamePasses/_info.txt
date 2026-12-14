@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: GamePasses
+FullName: ReplicatedStorage.Shared.GamePasses
+Parent: ReplicatedStorage.Shared

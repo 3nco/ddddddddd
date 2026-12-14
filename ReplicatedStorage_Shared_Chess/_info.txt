@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Chess
+FullName: ReplicatedStorage.Shared.Chess
+Parent: ReplicatedStorage.Shared

@@ -1,0 +1,4 @@
+Class: ModuleScript
+Name: Objectives
+FullName: ReplicatedStorage.Shared.Objectives
+Parent: ReplicatedStorage.Shared
