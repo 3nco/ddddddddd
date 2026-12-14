@@ -1,0 +1,7 @@
+Name=AirHandler
+Class=Model
+FullName=Workspace.Bank.Tower.Roof.Plant.AirHandler
+Parent=Workspace.Bank.Tower.Roof.Plant
+PrimaryPart=nil
+Attr.GasFloor=1
+DescendantCounts:

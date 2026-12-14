@@ -1,0 +1,6 @@
+Name=Antenna
+Class=Model
+FullName=Workspace.Bank.Tower.Roof.Details.Antenna
+Parent=Workspace.Bank.Tower.Roof.Details
+PrimaryPart=nil
+DescendantCounts:

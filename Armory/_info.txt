@@ -1,0 +1,9 @@
+Name=Armory
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.Armory
+Parent=Workspace.Town.PoliceStation.Fitout
+PrimaryPart=nil
+DescendantCounts:
+  Part=28
+  TextLabel=2
+  SurfaceGui=2

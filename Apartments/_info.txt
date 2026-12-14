@@ -1,0 +1,21 @@
+Name=Apartments
+Class=Model
+FullName=Workspace.Town.Buildings.Apartments
+Parent=Workspace.Town.Buildings
+PrimaryPart=nil
+Tags=House
+Attr.Lot=525, 0, 1479, 1, 0, 0, 0, 1, 0, 0, 0, 1
+Attr.Kind=Apartment
+DescendantCounts:
+  Part=1710
+  ProximityPrompt=146
+  TouchTransmitter=65
+  PointLight=65
+  WeldConstraint=40
+  Sound=21
+  PathfindingModifier=20
+  Seat=9
+  Model=3
+  Folder=2
+  Weld=1
+  Attachment=1

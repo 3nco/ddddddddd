@@ -1,0 +1,9 @@
+Name=ACUnit
+Class=Model
+FullName=Workspace.Town.Buildings.Two-Storey House.ACUnit
+Parent=Workspace.Town.Buildings.Two-Storey House
+PrimaryPart=Casing
+Pos=(52.8, 1.5, 1446.8)
+DescendantCounts:
+  Part=30
+  ProximityPrompt=1

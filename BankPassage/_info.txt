@@ -1,0 +1,6 @@
+Name=BankPassage
+Class=Model
+FullName=Workspace.Bank.Sewer.BankPassage
+Parent=Workspace.Bank.Sewer
+PrimaryPart=nil
+DescendantCounts:

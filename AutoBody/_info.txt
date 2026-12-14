@@ -1,0 +1,6 @@
+Name=AutoBody
+Class=Model
+FullName=Workspace.NewMap.Environment.Skyline.AutoBody
+Parent=Workspace.NewMap.Environment.Skyline
+PrimaryPart=nil
+DescendantCounts:

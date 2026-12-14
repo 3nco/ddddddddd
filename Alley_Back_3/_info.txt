@@ -1,0 +1,6 @@
+Name=Alley Back 3
+Class=Model
+FullName=Workspace.Bank.Environment.Skyline.Alley Back 3
+Parent=Workspace.Bank.Environment.Skyline
+PrimaryPart=nil
+DescendantCounts:

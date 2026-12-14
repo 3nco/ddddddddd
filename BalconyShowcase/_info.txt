@@ -1,0 +1,6 @@
+Name=BalconyShowcase
+Class=Model
+FullName=Workspace.Lab.Facility.Main.L2.Spine.BalconyShowcase
+Parent=Workspace.Lab.Facility.Main.L2.Spine
+PrimaryPart=nil
+DescendantCounts:

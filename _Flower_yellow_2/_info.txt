@@ -1,0 +1,8 @@
+Name= Flower yellow
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.Flowers. Flower yellow
+Parent=Workspace.Hideout.Compound.Scenery.Flowers
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=5
+  Model=4

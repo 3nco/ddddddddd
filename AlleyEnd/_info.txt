@@ -1,0 +1,6 @@
+Name=AlleyEnd
+Class=Model
+FullName=Workspace.Bank.Environment.Street.AlleyEnd
+Parent=Workspace.Bank.Environment.Street
+PrimaryPart=nil
+DescendantCounts:

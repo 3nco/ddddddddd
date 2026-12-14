@@ -1,0 +1,9 @@
+Name=AddOns
+Class=Model
+FullName=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body.AddOns
+Parent=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=10
+  WeldConstraint=10
+  Model=3

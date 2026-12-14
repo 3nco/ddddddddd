@@ -1,0 +1,6 @@
+Name=AlleyManhole
+Class=Model
+FullName=Workspace.Bank.Sewer.AlleyManhole
+Parent=Workspace.Bank.Sewer
+PrimaryPart=nil
+DescendantCounts:

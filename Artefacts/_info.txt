@@ -1,0 +1,6 @@
+Name=Artefacts
+Class=Model
+FullName=Workspace.Lab.Facility.Main.L2.Suite.Artefacts
+Parent=Workspace.Lab.Facility.Main.L2.Suite
+PrimaryPart=nil
+DescendantCounts:

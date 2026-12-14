@@ -1,0 +1,6 @@
+Name=BarrelCactus
+Class=Model
+FullName=Workspace.Desert.Environment.Scenery.BarrelCactus
+Parent=Workspace.Desert.Environment.Scenery
+PrimaryPart=nil
+DescendantCounts:

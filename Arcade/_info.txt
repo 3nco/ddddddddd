@@ -1,0 +1,7 @@
+Name=Arcade
+Class=Model
+FullName=Workspace.Mall.Building.Stores.Arcade
+Parent=Workspace.Mall.Building.Stores
+PrimaryPart=nil
+DescendantCounts:
+  Model=2

@@ -1,0 +1,7 @@
+Name=Airlock
+Class=Model
+FullName=Workspace.Lab.Facility.Cryo.Airlock
+Parent=Workspace.Lab.Facility.Cryo
+PrimaryPart=nil
+DescendantCounts:
+  Model=1

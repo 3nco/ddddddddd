@@ -1,0 +1,8 @@
+Name=ATM
+Class=Model
+FullName=Workspace.Bank.Tower.Ground.ATM
+Parent=Workspace.Bank.Tower.Ground
+PrimaryPart=nil
+Attr.Prefab=ATM
+DescendantCounts:
+  Model=1

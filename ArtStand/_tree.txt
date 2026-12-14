@@ -1,0 +1,5 @@
+Model : ArtStand
+  Part : Plinth size=(1.6,1.6,4.8)
+  Part : PlinthTop size=(1.8,0.2,5.0)
+  Part : ArtLight size=(0.6,0.3,0.6)
+    SpotLight : SpotLight

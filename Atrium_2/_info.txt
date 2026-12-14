@@ -1,0 +1,7 @@
+Name=Atrium
+Class=Model
+FullName=Workspace.Lab.Facility.Main.L1.Atrium
+Parent=Workspace.Lab.Facility.Main.L1
+PrimaryPart=nil
+DescendantCounts:
+  Model=22

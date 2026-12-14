@@ -1,0 +1,6 @@
+Name=AlleyBack
+Class=Model
+FullName=Workspace.NewMap.Environment.PrecinctAlley.AlleyBack
+Parent=Workspace.NewMap.Environment.PrecinctAlley
+PrimaryPart=nil
+DescendantCounts:

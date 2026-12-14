@@ -1,0 +1,24 @@
+Model : AddOns
+  Model : PoliceAddOn1
+    MeshPart : MeshPart size=(5.9,4.8,0.8)
+      WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(5.6,1.6,0.1)
+      WeldConstraint : WeldConstraint
+  Model : PoliceAddOn2
+    Model : Laptop
+      MeshPart : MeshPart size=(1.4,0.8,0.2)
+        WeldConstraint : WeldConstraint
+      MeshPart : MeshPart size=(1.7,0.9,1.0)
+        WeldConstraint : WeldConstraint
+      MeshPart : MeshPart size=(1.7,1.2,0.2)
+        WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(0.3,0.2,0.1)
+      WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(0.6,1.1,0.7)
+      WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(0.6,0.1,0.9)
+      WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(0.2,0.4,0.5)
+      WeldConstraint : WeldConstraint
+    MeshPart : MeshPart size=(1.1,0.3,0.9)
+      WeldConstraint : WeldConstraint

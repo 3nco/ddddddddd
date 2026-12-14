@@ -1,0 +1,37 @@
+Name=0t8i
+Class=Model
+FullName=Workspace.0t8i
+Parent=Workspace
+PrimaryPart=HumanoidRootPart
+Humanoid Health=100/100 RigType=Enum.HumanoidRigType.R15
+Pos=(-437.7, 3.7, 1387.1)
+Attr.Punches=39
+Attr.PunchSide=1
+Attr.AimPitch=-0.04
+Attr.Levelled=true
+DescendantCounts:
+  Vector3Value=69
+  Attachment=53
+  Animation=28
+  StringValue=22
+  NoCollisionConstraint=19
+  NumberValue=19
+  MeshPart=15
+  WrapTarget=15
+  AnimationConstraint=15
+  BallSocketConstraint=14
+  Sound=10
+  BodyPartDescription=6
+  Part=3
+  TextLabel=3
+  UIStroke=3
+  Frame=2
+  HumanoidDescription=1
+  SurfaceAppearance=1
+  BodyColors=1
+  BindableFunction=1
+  FaceControls=1
+  LocalScript=1
+  Weld=1
+  Humanoid=1
+  Script=1

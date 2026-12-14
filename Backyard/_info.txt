@@ -1,0 +1,9 @@
+Name=Backyard
+Class=Model
+FullName=Workspace.Town.Buildings.Cottage.Yard.Backyard
+Parent=Workspace.Town.Buildings.Cottage.Yard
+PrimaryPart=nil
+DescendantCounts:
+  Part=37
+  Model=2
+  PointLight=1

@@ -1,0 +1,9 @@
+Name=ACUnit
+Class=Model
+FullName=Workspace.Town.Buildings.Ranch House.ACUnit
+Parent=Workspace.Town.Buildings.Ranch House
+PrimaryPart=Casing
+Pos=(426.2, 1.5, 1433.2)
+DescendantCounts:
+  Part=30
+  ProximityPrompt=1

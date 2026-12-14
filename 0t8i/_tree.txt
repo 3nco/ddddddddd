@@ -1,0 +1,308 @@
+Model : 0t8i
+  Humanoid : Humanoid hp=100/100
+    Status : Status
+    Animator : Animator
+    NumberValue : BodyTypeScale = 0.18000000715255737
+    NumberValue : BodyProportionScale = 0
+    NumberValue : BodyWidthScale = 1.0177321434020996
+    NumberValue : BodyHeightScale = 1.0498710870742798
+    NumberValue : BodyDepthScale = 1.0498710870742798
+    NumberValue : HeadScale = 1.0605839490890503
+    HumanoidDescription : HumanoidDescription
+      BodyPartDescription : BodyPartDescription
+      BodyPartDescription : BodyPartDescription
+      BodyPartDescription : BodyPartDescription
+      BodyPartDescription : BodyPartDescription
+      BodyPartDescription : BodyPartDescription
+      BodyPartDescription : BodyPartDescription
+  Shirt : Shirt
+  Script : Health
+  LocalScript : Animate
+    StringValue : cheer = 
+      Animation : CheerAnim
+    StringValue : climb = 
+      Animation : ClimbAnim
+    StringValue : dance = 
+      Animation : Animation1
+        NumberValue : Weight = 10
+      Animation : Animation2
+        NumberValue : Weight = 10
+      Animation : Animation3
+        NumberValue : Weight = 10
+    StringValue : dance2 = 
+      Animation : Animation1
+        NumberValue : Weight = 10
+      Animation : Animation2
+        NumberValue : Weight = 10
+      Animation : Animation3
+        NumberValue : Weight = 10
+    StringValue : dance3 = 
+      Animation : Animation1
+        NumberValue : Weight = 10
+      Animation : Animation2
+        NumberValue : Weight = 10
+      Animation : Animation3
+        NumberValue : Weight = 10
+    StringValue : run = 
+      Animation : RunAnim
+    StringValue : jump = 
+      Animation : JumpAnim
+    StringValue : fall = 
+      Animation : FallAnim
+    StringValue : laugh = 
+      Animation : LaughAnim
+    StringValue : point = 
+      Animation : PointAnim
+    StringValue : sit = 
+      Animation : SitAnim
+    StringValue : toollunge = 
+      Animation : ToolLungeAnim
+    StringValue : toolnone = 
+      Animation : ToolNoneAnim
+    StringValue : toolslash = 
+      Animation : ToolSlashAnim
+    StringValue : wave = 
+      Animation : WaveAnim
+    NumberValue : ScaleDampeningPercent = 1
+    StringValue : walk = 
+      Animation : WalkAnim
+    StringValue : swim = 
+      Animation : Swim
+    StringValue : swimidle = 
+      Animation : SwimIdle
+    StringValue : pose = 
+      Animation : ZombiePose
+        NumberValue : Weight = 0
+    BindableFunction : PlayEmote
+    StringValue : idle = 
+      Animation : Animation1
+        NumberValue : Weight = 9
+      Animation : Animation2
+        NumberValue : Weight = 1
+    StringValue : mood = 
+      Animation : Animation1
+  BodyColors : Body Colors
+  Pants : Pants
+  MeshPart : LeftHand size=(1.0,0.3,1.1)
+    Attachment : LeftWristRigAttachment
+      Vector3Value : OriginalPosition = 0.00047898292541503906, 0.12504540383815765, 5.960464477539063e-08
+    BallSocketConstraint : LeftWristBallSocket
+    WrapTarget : LeftHand
+    Attachment : LeftGripAttachment
+      Vector3Value : OriginalPosition = 0, -0.14995451271533966, -1.4630612099608697e-07
+    AnimationConstraint : LeftWrist
+    Vector3Value : OriginalSize = 1, 0.30010032653808594, 1
+  MeshPart : LeftFoot size=(1.0,0.3,1.1)
+    Attachment : LeftFootAttachment
+      Vector3Value : OriginalPosition = 0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+    BallSocketConstraint : LeftAnkleBallSocket
+    Attachment : LeftAnkleRigAttachment
+      Vector3Value : OriginalPosition = -1.7881393432617188e-07, 0.10193967819213867, -0.0000017222776023118058
+    AnimationConstraint : LeftAnkle
+    WrapTarget : LeftFoot
+    Vector3Value : OriginalSize = 1, 0.2999992370605469, 1
+  MeshPart : RightUpperArm size=(1.0,1.3,1.1)
+    AnimationConstraint : RightShoulder
+    BallSocketConstraint : RightShoulderBallSocket
+    Attachment : RightElbowRigAttachment
+      Vector3Value : OriginalPosition = -5.960464477539062e-07, -0.334165096282959, 8.940696716308594e-08
+    Attachment : RightShoulderAttachment
+      Vector3Value : OriginalPosition = -8.344650268554688e-07, 0.5843266248703003, -2.7096831445305725e-08
+    WrapTarget : RightUpperArm
+    Attachment : RightShoulderRigAttachment
+      Attachment : JointRotation
+        Vector3Value : OriginalPosition = -0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+      Vector3Value : OriginalPosition = -0.5000007152557373, 0.39432668685913086, 8.940696716308594e-08
+    NoCollisionConstraint : RightHandNoCollision
+    Vector3Value : OriginalSize = 1, 1.1686992645263672, 1
+  MeshPart : RightUpperLeg size=(1.0,1.4,1.1)
+    Attachment : RightKneeRigAttachment
+      Vector3Value : OriginalPosition = -0, -0.4009464979171753, -0.000021876789105590433
+    Attachment : RightHipRigAttachment
+      Vector3Value : OriginalPosition = -0, 0.42078226804733276, -0.0000667300628265366
+    BallSocketConstraint : RightHipBallSocket
+    AnimationConstraint : RightHip
+    NoCollisionConstraint : RightFootNoCollision
+    WrapTarget : RightUpperLeg
+    Vector3Value : OriginalSize = 1, 1.2166004180908203, 0.9998989105224609
+  MeshPart : LeftUpperArm size=(1.0,1.3,1.1)
+    Attachment : LeftShoulderAttachment
+      Vector3Value : OriginalPosition = 2.384185791015625e-07, 0.5843266248703003, -2.7096831445305725e-08
+    Attachment : LeftElbowRigAttachment
+      Vector3Value : OriginalPosition = 0.0004792213439941406, -0.33405637741088867, 8.940696716308594e-08
+    WrapTarget : LeftUpperArm
+    BallSocketConstraint : LeftShoulderBallSocket
+    NoCollisionConstraint : LeftHandNoCollision
+    AnimationConstraint : LeftShoulder
+    Attachment : LeftShoulderRigAttachment
+      Attachment : JointRotation
+        Vector3Value : OriginalPosition = 0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+      Vector3Value : OriginalPosition = 0.5000003576278687, 0.39432668685913086, 8.940696716308594e-08
+    Vector3Value : OriginalSize = 1, 1.1686992645263672, 1
+  MeshPart : LowerTorso size=(2.0,0.4,1.1)
+    AnimationConstraint : Root
+    NoCollisionConstraint : LeftLowerLegNoCollision
+    NoCollisionConstraint : RightLowerLegNoCollision
+    Attachment : WaistFrontAttachment
+      Vector3Value : OriginalPosition = -1.3221986705502786e-07, -0.1999722570180893, -0.5000000596046448
+    Attachment : WaistBackAttachment
+      Vector3Value : OriginalPosition = -1.4641321399722074e-07, -0.1999722570180893, 0.5000000596046448
+    Attachment : WaistCenterAttachment
+      Vector3Value : OriginalPosition = -4.220008804622921e-07, -0.1999722570180893, -1.6543612251060553e-24
+    Attachment : RightHipRigAttachment
+      Vector3Value : OriginalPosition = 0.49999988079071045, -0.1999722570180893, -0.00001912085645017214
+    Attachment : LeftHipRigAttachment
+      Vector3Value : OriginalPosition = -0.5000001192092896, -0.1999722570180893, -0
+    Attachment : RootRigAttachment
+      Vector3Value : OriginalPosition = -1.1920928955078125e-07, -0.1999722570180893, -0
+    Attachment : WaistRigAttachment
+      Vector3Value : OriginalPosition = -1.1920928955078125e-07, 0.20002491772174835, 7.644625506630354e-20
+    NoCollisionConstraint : LeftUpperArmNoCollision
+    Vector3Value : OriginalSize = 2, 0.4001007080078125, 1
+    NoCollisionConstraint : RightUpperArmNoCollision
+    WrapTarget : LowerTorso
+  MeshPart : RightLowerArm size=(1.0,1.2,1.1)
+    BallSocketConstraint : RightElbowBallSocket
+    AnimationConstraint : RightElbow
+    Attachment : RightWristRigAttachment
+      Vector3Value : OriginalPosition = 1.1920928955078125e-07, -0.5009286999702454, -6.862447526056303e-18
+    Vector3Value : OriginalSize = 1, 1.0518989562988281, 1
+    Attachment : RightElbowRigAttachment
+      Vector3Value : OriginalPosition = 1.1920928955078125e-07, 0.2585794925689697, 7.644625506630354e-20
+    WrapTarget : RightLowerArm
+  MeshPart : Head size=(1.3,1.3,1.3)
+    NoCollisionConstraint : RightUpperArmNoCollision
+    AnimationConstraint : Neck
+    SurfaceAppearance : SurfaceAppearance
+    FaceControls : FaceControls
+    NoCollisionConstraint : HumanoidRootPartNoCollision
+    StringValue : AvatarPartScaleType = Classic
+    Attachment : HatAttachment
+      Vector3Value : OriginalPosition = 0, 0.6000000238418579, 0
+    Attachment : FaceCenterAttachment
+      Vector3Value : OriginalPosition = 0, 0, 0
+    Attachment : FaceFrontAttachment
+      Vector3Value : OriginalPosition = 3.9356886638586275e-09, 0, -0.6002722978591919
+    WrapTarget : Head
+    Attachment : NeckRigAttachment
+      Vector3Value : OriginalPosition = 0, -0.5, 0
+    NoCollisionConstraint : LeftUpperArmNoCollision
+    BallSocketConstraint : NeckBallSocket
+    Vector3Value : OriginalSize = 1.197849988937378, 1.2000004053115845, 1.197849988937378
+    Attachment : HairAttachment
+      Vector3Value : OriginalPosition = 0, 0.6000000238418579, 0
+    Sound : HeavyBreathing
+    BillboardGui : Title
+      Frame : Box
+        Frame : Title
+          TextLabel : Glow1
+          TextLabel : Glow2
+          TextLabel : Main
+  MeshPart : RightLowerLeg size=(1.0,1.4,1.1)
+    BallSocketConstraint : RightKneeBallSocket
+    AnimationConstraint : RightKnee
+    WrapTarget : RightLowerLeg
+    Attachment : RightAnkleRigAttachment
+      Vector3Value : OriginalPosition = -0, -0.5471571683883667, 0.00007626898150192574
+    Attachment : RightKneeRigAttachment
+      Vector3Value : OriginalPosition = -0, 0.37917429208755493, 0.000025553606974426657
+    Vector3Value : OriginalSize = 1, 1.1930999755859375, 1
+  MeshPart : LeftLowerArm size=(1.0,1.2,1.1)
+    Attachment : LeftElbowRigAttachment
+      Vector3Value : OriginalPosition = 0.0004786252975463867, 0.25868821144104004, 7.644625506630354e-20
+    Vector3Value : OriginalSize = 1, 1.0518989562988281, 1
+    WrapTarget : LeftLowerArm
+    Attachment : LeftWristRigAttachment
+      Vector3Value : OriginalPosition = 0.0004786252975463867, -0.5009286999702454, 7.644625506630354e-20
+    BallSocketConstraint : LeftElbowBallSocket
+    AnimationConstraint : LeftElbow
+  MeshPart : RightFoot size=(1.0,0.3,1.1)
+    WrapTarget : RightFoot
+    Vector3Value : OriginalSize = 1, 0.2999992370605469, 1
+    AnimationConstraint : RightAnkle
+    Attachment : RightAnkleRigAttachment
+      Vector3Value : OriginalPosition = -0, 0.10193955898284912, 0.00007644779543625191
+    BallSocketConstraint : RightAnkleBallSocket
+    Attachment : RightFootAttachment
+      Vector3Value : OriginalPosition = -0.01827743649482727, -0.15346026420593262, -0.05026386305689812
+  Part : CollisionPart size=(2.1,3.1,1.0)
+    Weld : Weld
+  MeshPart : RightHand size=(1.0,0.3,1.1)
+    Vector3Value : OriginalSize = 1, 0.30010032653808594, 1
+    AnimationConstraint : RightWrist
+    WrapTarget : RightHand
+    Attachment : RightWristRigAttachment
+      Vector3Value : OriginalPosition = 3.5762786865234375e-07, 0.12504540383815765, 5.960464477539063e-08
+    Attachment : RightGripAttachment
+      Vector3Value : OriginalPosition = 0, -0.14995451271533966, -1.4630612099608697e-07
+    BallSocketConstraint : RightWristBallSocket
+  MeshPart : LeftUpperLeg size=(1.0,1.4,1.1)
+    NoCollisionConstraint : LeftFootNoCollision
+    WrapTarget : LeftUpperLeg
+    Vector3Value : OriginalSize = 1, 1.2166004180908203, 0.9998989105224609
+    NoCollisionConstraint : RightUpperLegNoCollision
+    Attachment : LeftKneeRigAttachment
+      Vector3Value : OriginalPosition = 8.940696716308594e-08, -0.40110236406326294, -4.290814956675604e-07
+    BallSocketConstraint : LeftHipBallSocket
+    Attachment : LeftHipRigAttachment
+      Vector3Value : OriginalPosition = 5.960464477539063e-08, 0.4207821488380432, -1.6391277313232422e-07
+    AnimationConstraint : LeftHip
+  MeshPart : UpperTorso size=(2.0,1.8,1.1)
+    Attachment : LeftShoulderRigAttachment
+      Vector3Value : OriginalPosition = -1, 0.5630171298980713, 1.1920928955078125e-07
+      Attachment : JointRotation
+        Vector3Value : OriginalPosition = -1, 0.5630171298980713, 1.1920928955078125e-07
+    Attachment : BodyFrontAttachment
+      Vector3Value : OriginalPosition = -5.960464477539063e-08, -0.19998568296432495, -0.49999988079071045
+    NoCollisionConstraint : LeftUpperLegNoCollision
+    Attachment : RightShoulderRigAttachment
+      Attachment : JointRotation
+        Vector3Value : OriginalPosition = 0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+      Vector3Value : OriginalPosition = 0.9999999403953552, 0.5630171298980713, 1.1920928955078125e-07
+    Attachment : WaistRigAttachment
+      Vector3Value : OriginalPosition = -5.960464477539063e-08, -0.7999857068061829, 1.1920928955078125e-07
+    NoCollisionConstraint : LeftLowerLegNoCollision
+    AnimationConstraint : Waist
+    NoCollisionConstraint : RightLowerLegNoCollision
+    Attachment : NeckRigAttachment
+      Vector3Value : OriginalPosition = -5.960464477539063e-08, 0.8000171184539795, 1.1920928955078125e-07
+    Vector3Value : OriginalSize = 2, 1.6000003814697266, 1
+    NoCollisionConstraint : LeftLowerArmNoCollision
+    NoCollisionConstraint : RightLowerArmNoCollision
+    BallSocketConstraint : WaistBallSocket
+    WrapTarget : UpperTorso
+    NoCollisionConstraint : RightUpperLegNoCollision
+    Attachment : NeckAttachment
+      Vector3Value : OriginalPosition = -5.058594965134944e-08, 0.8000171184539795, 7.111724187325308e-08
+    Attachment : RightCollarAttachment
+      Vector3Value : OriginalPosition = 0.9999999403953552, 0.8000167608261108, 4.612959969563235e-08
+    Attachment : LeftCollarAttachment
+      Vector3Value : OriginalPosition = -0.9999998807907104, 0.8000169992446899, -7.273973778865184e-08
+    Attachment : BodyBackAttachment
+      Vector3Value : OriginalPosition = -5.960464477539063e-08, -0.19998568296432495, 0.5
+    NoCollisionConstraint : HumanoidRootPartNoCollision
+  MeshPart : LeftLowerLeg size=(1.0,1.4,1.1)
+    Vector3Value : OriginalSize = 1, 1.1930999755859375, 1
+    Attachment : LeftAnkleRigAttachment
+      Vector3Value : OriginalPosition = -1.1920928955078125e-07, -0.5471571683883667, -0.0000022140159217087785
+    Attachment : LeftKneeRigAttachment
+      Vector3Value : OriginalPosition = 2.9802322387695312e-08, 0.3790184259414673, -1.6086059417830256e-07
+    WrapTarget : LeftLowerLeg
+    BallSocketConstraint : LeftKneeBallSocket
+    AnimationConstraint : LeftKnee
+  Part : HumanoidRootPart size=(2.1,3.1,1.0)
+    Vector3Value : OriginalSize = 2, 2, 1
+    Attachment : RootRigAttachment
+      Vector3Value : OriginalPosition = 0, -0.3499999940395355, 0
+    Attachment : RootAttachment
+      Vector3Value : OriginalPosition = 0, 0, 0
+    Sound : Climbing
+    Sound : Died
+    Sound : GettingUp
+    Sound : Swimming
+    Sound : Jumping
+    Sound : Landing
+    Sound : Splash
+    Sound : FreeFalling
+    Sound : Running
+  Part : E5B8a=[LHco size=(2.0,0.2,1.5)

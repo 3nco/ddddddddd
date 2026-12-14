@@ -1,0 +1,6 @@
+Name=Atrium
+Class=Model
+FullName=Workspace.Lab.Facility.Main.Shell.Atrium
+Parent=Workspace.Lab.Facility.Main.Shell
+PrimaryPart=nil
+DescendantCounts:

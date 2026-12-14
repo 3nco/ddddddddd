@@ -1,0 +1,8 @@
+Name=ArtStand
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.ArtStand
+Parent=Workspace.Town.PoliceStation.Fitout
+PrimaryPart=nil
+DescendantCounts:
+  Part=3
+  SpotLight=1
