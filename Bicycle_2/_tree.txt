@@ -1,0 +1,11 @@
+Model : Bicycle
+  MeshPart : Black size=(6.7,4.0,2.5)
+    WeldConstraint : WeldConstraint
+  Part : Root size=(6.5,4.0,2.2)
+    AlignOrientation : CarryOrientation
+    Attachment : GrabAttachment
+    AlignPosition : CarryPosition
+  MeshPart : Metal size=(6.3,3.8,1.5)
+    WeldConstraint : WeldConstraint
+  MeshPart : Body size=(4.3,2.5,0.7)
+    WeldConstraint : WeldConstraint

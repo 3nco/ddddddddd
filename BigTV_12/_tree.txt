@@ -1,0 +1,19 @@
+Model : BigTV
+  Part : Root size=(5.3,3.4,0.7)
+    AlignPosition : CarryPosition
+    Attachment : GrabAttachment
+    AlignOrientation : CarryOrientation
+  Part : Panel size=(5.3,3.0,0.1)
+    WeldConstraint : WeldConstraint
+  Part : Back size=(3.2,1.8,0.2)
+    WeldConstraint : WeldConstraint
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Screen size=(5.2,2.8,0.0)
+    WeldConstraint : WeldConstraint
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint

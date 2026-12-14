@@ -1,0 +1,23 @@
+Name=BigTV
+Class=Model
+FullName=Workspace.Loot.BigTV
+Parent=Workspace.Loot
+PrimaryPart=Root
+Pos=(-382.1, 4.7, 1464.7)
+Tags=Loot
+Attr.Template=BigTV
+Attr.Weight=3
+Attr.Value=800
+Attr.Rooms=TVLarge,BackyardBig
+Attr.DisplayName=Big Screen TV
+DescendantCounts:
+  Frame=14
+  Part=8
+  WeldConstraint=7
+  SurfaceGui=3
+  Attachment=1
+  UICorner=1
+  TextLabel=1
+  AlignPosition=1
+  UIGradient=1
+  AlignOrientation=1

@@ -1,0 +1,6 @@
+Name=Bench
+Class=Model
+FullName=Workspace.Bank.Tower.Hall.Furniture.Bench
+Parent=Workspace.Bank.Tower.Hall.Furniture
+PrimaryPart=nil
+DescendantCounts:

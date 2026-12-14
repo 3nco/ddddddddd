@@ -1,0 +1,6 @@
+Name=Benches
+Class=Model
+FullName=Workspace.Lab.Facility.Greenhouse.Benches
+Parent=Workspace.Lab.Facility.Greenhouse
+PrimaryPart=nil
+DescendantCounts:

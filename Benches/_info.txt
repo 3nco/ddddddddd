@@ -1,0 +1,7 @@
+Name=Benches
+Class=Model
+FullName=Workspace.Town.Environment.Park.Benches
+Parent=Workspace.Town.Environment.Park
+PrimaryPart=nil
+DescendantCounts:
+  Part=60

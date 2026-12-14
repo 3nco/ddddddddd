@@ -1,0 +1,6 @@
+Name=Bench
+Class=Model
+FullName=Workspace.Bank.Environment.Street.Bench
+Parent=Workspace.Bank.Environment.Street
+PrimaryPart=nil
+DescendantCounts:

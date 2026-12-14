@@ -1,0 +1,19 @@
+Name=Binoculars
+Class=Model
+FullName=Workspace.Loot.Binoculars
+Parent=Workspace.Loot
+PrimaryPart=Root
+Pos=(406.2, 30.7, 1252.0)
+Tags=Loot
+Attr.Template=Binoculars
+Attr.Weight=1
+Attr.Value=95
+Attr.Rooms=LivingRoom,Office,Basement,MidtownPawn,MidtownGarage,IslandLivingRoom,IslandBoathouse,IslandDockOffice,IslandGenerator,MallSports,MallOutdoors,LabSecurity,LabBooth,LabHut,LabShed
+Attr.DisplayName=Binoculars
+DescendantCounts:
+  WeldConstraint=5
+  Part=5
+  MeshPart=1
+  AlignOrientation=1
+  AlignPosition=1
+  Attachment=1

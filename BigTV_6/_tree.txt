@@ -1,0 +1,39 @@
+Model : BigTV
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Back size=(3.2,1.8,0.2)
+    WeldConstraint : WeldConstraint
+    SurfaceGui : BackPrint
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+      Frame : Frame
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Screen size=(5.2,2.8,0.0)
+    WeldConstraint : WeldConstraint
+    SurfaceGui : FrontPrint
+      Frame : Frame
+        UIGradient : UIGradient
+      Frame : Frame
+      Frame : Frame
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint
+  Part : Root size=(5.3,3.4,0.7)
+    AlignOrientation : CarryOrientation
+    AlignPosition : CarryPosition
+    Attachment : GrabAttachment
+  Part : Panel size=(5.3,3.0,0.1)
+    WeldConstraint : WeldConstraint
+    SurfaceGui : FrontPrint
+      TextLabel : TextLabel
+      Frame : Frame
+        UICorner : UICorner
+  Part : Foot size=(0.1,0.1,0.6)
+    WeldConstraint : WeldConstraint

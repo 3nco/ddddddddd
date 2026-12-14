@@ -1,0 +1,20 @@
+Name=Bicycle
+Class=Model
+FullName=Workspace.Loot.Bicycle
+Parent=Workspace.Loot
+PrimaryPart=Root
+Pos=(-425.9, 2.3, 1455.4)
+Tags=Loot
+Attr.SpawnWeight=1
+Attr.Template=Bicycle
+Attr.Weight=2
+Attr.Value=450
+Attr.Rooms=Yard,MidtownAlley,MidtownGarage,MallSportsFloor
+Attr.DisplayName=Bicycle
+DescendantCounts:
+  WeldConstraint=3
+  MeshPart=3
+  AlignOrientation=1
+  Part=1
+  Attachment=1
+  AlignPosition=1
