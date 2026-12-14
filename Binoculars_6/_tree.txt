@@ -1,0 +1,15 @@
+Model : Binoculars
+  Part : Binoculars size=(0.1,0.3,0.3)
+    WeldConstraint : WeldConstraint
+  MeshPart : Binoculars size=(0.9,0.4,0.9)
+    WeldConstraint : WeldConstraint
+  Part : Root size=(0.9,0.4,0.9)
+    AlignOrientation : CarryOrientation
+    AlignPosition : CarryPosition
+    Attachment : GrabAttachment
+  Part : Binoculars size=(0.0,0.4,0.4)
+    WeldConstraint : WeldConstraint
+  Part : Binoculars size=(0.1,0.3,0.3)
+    WeldConstraint : WeldConstraint
+  Part : Binoculars size=(0.0,0.4,0.4)
+    WeldConstraint : WeldConstraint

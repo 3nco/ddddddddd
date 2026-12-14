@@ -1,0 +1,8 @@
+Name=Body
+Class=Model
+FullName=Workspace.Desert.SheriffOffice.ParkedCars.PoliceCar.Body
+Parent=Workspace.Desert.SheriffOffice.ParkedCars.PoliceCar
+PrimaryPart=nil
+DescendantCounts:
+  Model=30
+  Folder=1

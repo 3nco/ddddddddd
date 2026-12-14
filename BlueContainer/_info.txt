@@ -1,0 +1,7 @@
+Name=BlueContainer
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.BlueContainer
+Parent=Workspace.Hideout.Compound.Scenery
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=12

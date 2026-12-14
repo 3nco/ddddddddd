@@ -1,0 +1,13 @@
+Model : BlueContainer
+  MeshPart : Cube.015 size=(10.3,10.4,24.2)
+  MeshPart : Cube.004 size=(10.0,10.2,24.0)
+  MeshPart : Cube.024 size=(9.8,9.8,22.7)
+  MeshPart : Cube.021 size=(7.5,10.1,24.3)
+  MeshPart : Cube.012 size=(7.0,2.5,24.1)
+  MeshPart : Cube.018 size=(7.7,8.5,24.2)
+  MeshPart : Cylinder.002 size=(7.2,10.0,24.1)
+  MeshPart : Cube.027 size=(9.3,10.0,22.8)
+  MeshPart : Cube.020 size=(9.9,7.0,23.7)
+  MeshPart : Cube.025 size=(9.8,10.2,23.4)
+  MeshPart : Cube size=(9.5,9.5,23.2)
+  MeshPart : Cube.002 size=(9.0,9.4,23.5)

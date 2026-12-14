@@ -1,0 +1,10 @@
+Name=Body
+Class=Model
+FullName=Workspace.Hideout.Truck.Tractor.Body
+Parent=Workspace.Hideout.Truck.Tractor
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=155
+  SpotLight=19
+  Part=18
+  Model=15

@@ -1,0 +1,16 @@
+Model : Body
+  Model : Idk
+    Model : Paint
+    Model : Windows
+  Model : Headlight
+    Model : G1
+  Model : Brakes
+    Model : G1
+  Model : Reverse
+    Model : G1
+  Model : Highlight
+    Model : G1
+  Model : Left
+    Model : G1
+  Model : Right
+    Model : G1

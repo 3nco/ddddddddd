@@ -1,0 +1,12 @@
+Name=Body
+Class=Model
+FullName=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body
+Parent=Workspace.Town.PoliceStation.ParkedCars.PoliceCar
+PrimaryPart=nil
+DescendantCounts:
+  WeldConstraint=100
+  MeshPart=87
+  Model=30
+  Part=13
+  Decal=3
+  Folder=1

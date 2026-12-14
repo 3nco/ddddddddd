@@ -1,0 +1,8 @@
+Name=Body
+Class=Model
+FullName=Workspace.Town.Cars.KiaOptima.Body
+Parent=Workspace.Town.Cars.KiaOptima
+PrimaryPart=nil
+DescendantCounts:
+  WeldConstraint=40
+  UnionOperation=40

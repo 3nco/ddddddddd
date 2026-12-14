@@ -1,0 +1,6 @@
+Name=Body
+Class=Model
+FullName=Workspace.Bank.Tower.Ground.ATM.Body
+Parent=Workspace.Bank.Tower.Ground.ATM
+PrimaryPart=nil
+DescendantCounts:

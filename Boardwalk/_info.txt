@@ -1,0 +1,6 @@
+Name=Boardwalk
+Class=Model
+FullName=Workspace.Desert.SheriffOffice.Yard.Boardwalk
+Parent=Workspace.Desert.SheriffOffice.Yard
+PrimaryPart=nil
+DescendantCounts:

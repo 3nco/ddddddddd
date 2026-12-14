@@ -1,0 +1,28 @@
+Name=Body
+Class=Model
+FullName=Workspace.Island.Rusty.Body
+Parent=Workspace.Island.Rusty
+PrimaryPart=HumanoidRootPart
+Humanoid Health=100/100 RigType=Enum.HumanoidRigType.R15
+Pos=(-2697.0, 11.6, 4079.7)
+DescendantCounts:
+  Vector3Value=74
+  Attachment=54
+  NoCollisionConstraint=19
+  MeshPart=16
+  AnimationConstraint=15
+  WrapTarget=15
+  BallSocketConstraint=14
+  NumberValue=6
+  Part=4
+  WeldConstraint=3
+  HumanoidDescription=1
+  Pants=1
+  FaceControls=1
+  SpecialMesh=1
+  Status=1
+  Humanoid=1
+  RigidConstraint=1
+  Decal=1
+  Accessory=1
+  Animator=1

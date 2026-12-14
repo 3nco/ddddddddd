@@ -1,0 +1,7 @@
+Name=Body
+Class=Model
+FullName=Workspace.Desert.Truck.Tractor.Body
+Parent=Workspace.Desert.Truck.Tractor
+PrimaryPart=nil
+DescendantCounts:
+  Model=15

@@ -1,0 +1,7 @@
+Name=Body
+Class=Model
+FullName=Workspace.Island.RustysHelicopter.Heli1.Heli.Plane.Body.Body.Body
+Parent=Workspace.Island.RustysHelicopter.Heli1.Heli.Plane.Body.Body
+PrimaryPart=nil
+DescendantCounts:
+  Model=4

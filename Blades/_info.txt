@@ -1,0 +1,6 @@
+Name=Blades
+Class=Model
+FullName=Workspace.Desert.Environment.Landmarks.Windmill.Blades
+Parent=Workspace.Desert.Environment.Landmarks.Windmill
+PrimaryPart=nil
+DescendantCounts:

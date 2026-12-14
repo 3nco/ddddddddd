@@ -1,0 +1,18 @@
+Name=Body
+Class=Model
+FullName=Workspace.Town.PoliceStation.Helicopter.Heli1.Heli.Plane.Body.Body.Body
+Parent=Workspace.Town.PoliceStation.Helicopter.Heli1.Heli.Plane.Body.Body
+PrimaryPart=Union
+Pos=(259.4, 21.3, 1742.8)
+DescendantCounts:
+  WeldConstraint=57
+  MeshPart=22
+  Part=19
+  UnionOperation=16
+  Decal=16
+  SurfaceGui=8
+  TextBox=6
+  Model=4
+  CylinderMesh=3
+  ImageButton=2
+  SpecialMesh=2

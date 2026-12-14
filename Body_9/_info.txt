@@ -1,0 +1,8 @@
+Name=Body
+Class=Model
+FullName=Workspace.Town.Atms.Atm.Body
+Parent=Workspace.Town.Atms.Atm
+PrimaryPart=nil
+DescendantCounts:
+  Part=71
+  MeshPart=55
