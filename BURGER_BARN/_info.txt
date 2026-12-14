@@ -1,0 +1,6 @@
+Name=BURGER BARN
+Class=Model
+FullName=Workspace.Mall.Building.FoodCourt.BURGER BARN
+Parent=Workspace.Mall.Building.FoodCourt
+PrimaryPart=nil
+DescendantCounts:

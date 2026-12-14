@@ -1,0 +1,7 @@
+Name=Brakes
+Class=Model
+FullName=Workspace.NewMap.Truck.Tractor.Body.Brakes
+Parent=Workspace.NewMap.Truck.Tractor.Body
+PrimaryPart=nil
+DescendantCounts:
+  Model=1

@@ -1,0 +1,4 @@
+Model : Bush
+  Model : Bush
+    MeshPart : Stthesis size=(4.0,3.7,4.4)
+    MeshPart : Stthesis size=(2.4,2.5,2.2)

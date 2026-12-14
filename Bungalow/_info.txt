@@ -1,0 +1,22 @@
+Name=Bungalow
+Class=Model
+FullName=Workspace.Town.Buildings.Bungalow
+Parent=Workspace.Town.Buildings
+PrimaryPart=nil
+Tags=House
+Attr.Lot=265, 0, 1479, 1, 0, 0, 0, 1, 0, 0, 0, 1
+Attr.Kind=House
+DescendantCounts:
+  Part=466
+  ProximityPrompt=36
+  PointLight=17
+  TouchTransmitter=14
+  WeldConstraint=10
+  Sound=6
+  Seat=5
+  PathfindingModifier=5
+  WedgePart=4
+  Model=3
+  Folder=2
+  Attachment=1
+  Weld=1

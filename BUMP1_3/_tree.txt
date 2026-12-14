@@ -1,0 +1,9 @@
+Model : BUMP1
+  Model : LicencePlateModel
+    MeshPart : PlateHolder size=(1.4,0.7,1.2)
+      WeldConstraint : WeldConstraint
+    MeshPart : PlatePart size=(1.3,0.6,1.2)
+      WeldConstraint : WeldConstraint
+      Decal : PlateTexture tex=rbxassetid://2924635871
+  MeshPart : MeshPart size=(6.6,0.2,0.1)
+    WeldConstraint : WeldConstraint

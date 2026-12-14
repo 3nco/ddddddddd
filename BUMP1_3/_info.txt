@@ -1,0 +1,10 @@
+Name=BUMP1
+Class=Model
+FullName=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body.BUMP1
+Parent=Workspace.Town.PoliceStation.ParkedCars.PoliceCar.Body
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=3
+  WeldConstraint=3
+  Decal=1
+  Model=1

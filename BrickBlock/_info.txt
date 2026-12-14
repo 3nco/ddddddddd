@@ -1,0 +1,7 @@
+Name=BrickBlock
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.BrickBlock
+Parent=Workspace.Hideout.Compound.Scenery
+PrimaryPart=nil
+DescendantCounts:
+  Model=1

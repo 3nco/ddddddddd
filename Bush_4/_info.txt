@@ -1,0 +1,7 @@
+Name=Bush
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.Outside.Bush.Bush
+Parent=Workspace.Hideout.Compound.Scenery.Outside.Bush
+PrimaryPart=nil
+DescendantCounts:
+  MeshPart=2

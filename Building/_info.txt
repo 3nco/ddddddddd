@@ -1,0 +1,11 @@
+Name=Building
+Class=Model
+FullName=Workspace.Mall.Building
+Parent=Workspace.Mall
+PrimaryPart=nil
+Tags=House
+Attr.LootTable=Mall
+Attr.DisplayName=mall
+DescendantCounts:
+  Model=279
+  Folder=17

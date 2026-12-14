@@ -1,0 +1,7 @@
+Name=BUMP1
+Class=Model
+FullName=Workspace.Desert.SheriffOffice.ParkedCars.PoliceCar.Body.BUMP1
+Parent=Workspace.Desert.SheriffOffice.ParkedCars.PoliceCar.Body
+PrimaryPart=nil
+DescendantCounts:
+  Model=1

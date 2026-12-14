@@ -1,0 +1,10 @@
+Name=Bullpen
+Class=Model
+FullName=Workspace.Town.PoliceStation.Fitout.Bullpen
+Parent=Workspace.Town.PoliceStation.Fitout
+PrimaryPart=nil
+DescendantCounts:
+  Part=139
+  Model=24
+  TextLabel=3
+  SurfaceGui=1

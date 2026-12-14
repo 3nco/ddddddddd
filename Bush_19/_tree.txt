@@ -1,0 +1,6 @@
+Model : Bush
+  Model : Bush
+    MeshPart : Leaf size=(5.3,3.9,4.5)
+      SurfaceAppearance : SurfaceAppearance
+    MeshPart : Leaf size=(3.6,3.1,2.7)
+      SurfaceAppearance : SurfaceAppearance

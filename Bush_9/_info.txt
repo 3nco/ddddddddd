@@ -1,0 +1,10 @@
+Name=Bush
+Class=Model
+FullName=Workspace.Hideout.Compound.Scenery.Outside.Bush
+Parent=Workspace.Hideout.Compound.Scenery.Outside
+PrimaryPart=nil
+Tags=Assistant:4f9589ed-f6e0-4b19-ac76-2aad4a06b01e
+DescendantCounts:
+  SurfaceAppearance=2
+  MeshPart=2
+  Model=1
